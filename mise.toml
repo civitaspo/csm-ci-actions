@@ -1,6 +1,6 @@
 [tools]
 bun = "1.4.4"
-"github:jdx/jactionlint" = "v2.6.0"
+"github:jdx/jactionlint" = "v2.7.0"
 "github:github/gh-actions-lock" = { version = "v0.4.1", bin = "gh-actions-lock" }
 
 [tasks.actions-lock]
