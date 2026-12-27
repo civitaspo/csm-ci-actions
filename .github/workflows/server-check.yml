@@ -31,6 +31,6 @@ jobs:
       - uses: ./.csm-ci-actions/actions/server/check-config
         with:
           path: ${{ inputs.config-path }}
-      - uses: jdx/jactionlint@72c00452809bcca05b8bc12acdcf15dd7a9c1c5e # v2.6.0
+      - uses: jdx/arbitre@89e2bcc95c89e7d4509061a19636c436f808a726 # v3.0.0
         with:
           online: "true"
